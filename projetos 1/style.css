@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: hsl(241, 57%, 18%);
+}
+
+header {
+    background-color: hsl(207, 44%, 59%);
+    padding: 40px 0;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    border-radius: 50px;
+    height: 100px;
+    width: 100px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+}
+
+.menu ul li {
+    margin-left: 20px;
+}
+
+.menu ul li {
+    color: hsl(187, 38%, 54%);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu ul li a:hover {
+    color: #5c73be;
+}
+
+.titulo {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fffffff4;
+}
+
+.titulo h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.texto {
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: justify;
+}
+
+.imagens {
+    text-align: center;
+    padding: 20px;
+}
+
+.imagens h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.galeria {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.galeria img {
+    max-width: 100%;
+    height: auto;
+    width: 300px;
+    height: 200px;
+    border-radius: 20px;
+}
+
+.videos {
+    text-align: center;
+    padding: 20px;
+}
+
+.videos h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.video-container {
+    max-width: 622px;
+    margin: 0 auto;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 349px;
+}
+
+footer {
+    background-color: hsl(207, 44%, 59%);
+    color: rgb(255, 255, 255);
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.redes-sociais a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.redes-sociais:hover {
+    color: #fcfcfc;
+}
+
+@media(max-width: 800px) {
+    .header-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu ul li {
+        margin: 20px 0;
+    }
+
+    .galeria {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .video-container iframe {
+        height: 300px;
+    }
+}
